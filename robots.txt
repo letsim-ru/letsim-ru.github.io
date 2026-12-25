@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://letsim-ru.github.io/sitemap.xml

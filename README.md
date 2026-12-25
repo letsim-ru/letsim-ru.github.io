@@ -1,2 +1,5 @@
-# letsim-ru.github.io
-Travel eSIM prices by country (RUB): open data tables, 196 destinations
+# Цены eSIM по странам мира
+
+Открытые данные Letsim (letsim.ru), магазина туристических eSIM. Сайт: https://letsim-ru.github.io/
+
+Лицензия: CC BY 4.0.
